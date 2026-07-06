@@ -9,7 +9,7 @@ import (
 )
 
 type HttpSever struct {
-	Addr string `yaml:"http_server"`
+	Addr string `yaml:"address"`
 }
 type Config struct {
 	Env          string `yaml:"env" env:"ENV" env-required:"true" env-default:"production"`
